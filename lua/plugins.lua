@@ -69,4 +69,11 @@ return {
 			-- your awesome configuration here
 		},
 	},
+	{ "amansingh-afk/milli.nvim", lazy = false },
+	{
+		"folke/drop.nvim",
+		opts = {
+			-- ...
+		},
+	},
 }
